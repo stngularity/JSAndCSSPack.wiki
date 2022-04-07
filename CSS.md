@@ -1,35 +1,37 @@
 # CSS
-## Чекбоксы переключатели
+## Switches
 ```html
 <input type="checkbox" id="check1" class="toggle">
-<label for="check1">Обычный переключатель</label>
+<label for="check1">Default switch</label>
 
 <input type="checkbox" id="check2" class="toggle colored">
-<label for="check2">Цветной переключатель</label>
+<label for="check2">Colored switch</label>
 
 <input type="checkbox" id="check3" class="toggle" disabled>
-<label for="check3">Выключенный переключатель</label>
+<label for="check3">Disabled switch</label>
 ```
+**Additional classes:** `colored`
 
-## Кнопки
+## Buttons
 ```html
-<button class="btn">Обычная кнопка</button>
-<button class="btn danger">Опасная(красная) кнопка</button>
-<button class="btn success">Успешная(зелёная) кнопка</button>
-<button class="btn main">Главная кнопка</button>
+<button class="btn">Default button</button>
+<button class="btn danger">Danger(red) button</button>
+<button class="btn success">success(green) button</button>
+<button class="btn main">Main button</button>
 ```
+**Additional classes:** `danger`, `success`, `main` and `rounded`
 
-## Инпуты
+## Inputs
 ```html
-<input type="text" class="input" placeholder="Текстовый инпут">
-<input type="file" class="input">
-<input type="text" class="input validation" required placeholder="Текстовое поле с валидатором">
+<input type="text" class="input" placeholder="Text input">
+<input type="file" class="input"> // File input
+<input type="text" class="input validation" required placeholder="Text input with validation">
 <select class="select">
-    <option value="1">Селект меню</option>
+    <option value="1">Select menu</option>
 </select>
 ```
 
-## Полоса прокрутки
+## Scrollbar
 ```html
 <html class="new-scrollbar">
     ...
