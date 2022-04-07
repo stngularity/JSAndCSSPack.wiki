@@ -1,5 +1,8 @@
-# Главная страница
-Привет, это документация проекта "JS&CSSPack" от TheStngularity. Здесь вы увидите:
-- Как установить данный пак
-- Как использовать его
-и многое другое!
+# Main page
+Hello, this is the documentation of project "JS&CSSPack" by TheStngularity. Here you will see:
+- How to install this pack
+- How to use it
+  - CSS part
+  - JS part
+
+And much more!
