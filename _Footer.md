@@ -1,1 +1,1 @@
-**SyrGroup & TheStnularity © 2021-2022 Все права защищены**
+**SyrGroup & TheStnularity © 2021-2022 All rights reserved**
