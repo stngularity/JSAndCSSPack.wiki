@@ -7,4 +7,9 @@
   - [Scrollbar](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#scrollbar)
 
 **[JS](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS)**
-  - []()
+  - [Toasts](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#toasts)
+      - [Arguments](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#arguments)
+  - [Modal](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#modal)
+      - [Arguments](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#arguments-1)
+          - [Button](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#button)
+          - [Modal](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#modal-1)
