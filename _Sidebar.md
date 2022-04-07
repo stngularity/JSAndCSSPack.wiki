@@ -1,6 +1,7 @@
-[Главная страница](https://github.com/TheStngularity/JSAndCSSPack/wiki)
+[Home](https://github.com/TheStngularity/JSAndCSSPack/wiki)
+
 [CSS](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS)
-  - [Чекбоксы-переключатели](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#%D0%A7%D0%B5%D0%BA%D0%B1%D0%BE%D0%BA%D1%81%D1%8B-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D0%B8)
+  - [Switches](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#switches)
   - [Кнопки](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#%D0%9A%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8)
   - [Инпуты](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#%D0%98%D0%BD%D0%BF%D1%83%D1%82%D1%8B)
   - [Полоса Прокрутки](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#%D0%9F%D0%BE%D0%BB%D0%BE%D1%81%D0%B0-%D0%BF%D1%80%D0%BE%D0%BA%D1%80%D1%83%D1%82%D0%BA%D0%B8)
