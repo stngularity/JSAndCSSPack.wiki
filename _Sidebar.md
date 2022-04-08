@@ -1,4 +1,4 @@
-[Home](https://github.com/TheStngularity/JSAndCSSPack/wiki)
+**[Home](https://github.com/TheStngularity/JSAndCSSPack/wiki)**
 
 **[CSS](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS)**
   - [Switches](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#switches)
