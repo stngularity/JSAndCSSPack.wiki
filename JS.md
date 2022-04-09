@@ -58,3 +58,4 @@ Argument | Type | Required? | Default Value | Options | Description
 `title` | String | Y | "" | — | A title of the modal
 `content` | HTML or String | Y | "" | — | A content of the modal
 `buttons` | List[Button] | N | [] | — | A buttons of the modal
+`animation` | String | N | top-center | top-center, bottom-center, left-center, right-center or opacity | A animation of the modal
