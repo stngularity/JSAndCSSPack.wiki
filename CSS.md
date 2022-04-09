@@ -20,8 +20,8 @@
 <button class="btn main">Main button</button>
 ```
 **Additional classes:** 
-- **`Default buttons:`** `danger`, `success`, `main` and `rounded`
-- **`Buttons for "social networks" and important sites:`** `vk`, `discord`, `google`, `twitter`, `github` and `reddit`
+- **Default buttons:** `danger`, `success`, `main` and `rounded`
+- **Buttons for "social networks" and important sites:** `vk`, `discord`, `google`, `twitter`, `github` and `reddit`
 
 ## Inputs
 ```html
