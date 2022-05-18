@@ -43,7 +43,12 @@
 
 ## Scrollbar
 ```html
-<html class="new-scrollbar">
+<html class="custom-scrollbar">
     ...
 </html>
+```
+
+## Tooltips
+```html
+<div data-tooltip="This is a tooltip!">Hover at me</div>
 ```
