@@ -126,7 +126,7 @@ Argument | Type | Required? | Default Value | Options | Description
 Argument | Type | Required? | Default Value | Options | Description
 -------- | ---- | --------- | ------------- | ------- | -----------
 `selector` | String | Y | — | — | Table selector
-`config` | Object | Y | — | — | Table config
+`config` | Object | Y | — | — | [Table config](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#config)
 
 ##### Config
 Argument | Type | Required? | Default Value | Options | Description
@@ -135,7 +135,7 @@ Argument | Type | Required? | Default Value | Options | Description
 `title` | String | N | — | — | Table title
 `rowsPerPage` | Number | N | 5 | — | Table rows per page
 `width` | String | N | `adaptive` | — | Table width(Not recommended to change)
-`columns` | Array<Object> | Y | — | — | Table columns
+`columns` | Array<Object> | Y | — | — | [Table columns](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#column)
 `rows` | Array<Object> | Y | — | — | Table rows
 
 #### Column
