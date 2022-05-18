@@ -5,6 +5,7 @@
   - [Buttons](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#buttons)
   - [Inputs](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#inputs)
   - [Scrollbar](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#scrollbar)
+  - [Tooltips](https://github.com/TheStngularity/JSAndCSSPack/wiki/CSS#tooltips)
 
 **[JS](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS)**
   - [Toasts](https://github.com/TheStngularity/JSAndCSSPack/wiki/JS#toasts)
